@@ -1,0 +1,15 @@
+{
+ "title": "Stanovanje, 73 m²",
+ "sub": "Črnomelj · zgrajeno 1939 · prodano 2025",
+ "answer": 90000,
+ "decimals": 0,
+ "label": "Prodano za",
+ "img": "img/home/19.jpg",
+ "credit": "Geodetska uprava Republike Slovenije, Evidenca trga nepremičnin in ortofoto, stanje 26. 12. 2026",
+ "creditUrl": null,
+ "circle": {
+  "x": 0.5526,
+  "y": 0.5095,
+  "r": 0.1528
+ }
+}

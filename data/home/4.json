@@ -1,0 +1,15 @@
+{
+ "title": "Stanovanje, 28 m²",
+ "sub": "Novo mesto, Šmihel pri Novem mestu · zgrajeno 1976 · prodano 2025",
+ "answer": 80000,
+ "decimals": 0,
+ "label": "Prodano za",
+ "img": "img/home/4.jpg",
+ "credit": "Geodetska uprava Republike Slovenije, Evidenca trga nepremičnin in ortofoto, stanje 26. 12. 2026",
+ "creditUrl": null,
+ "circle": {
+  "x": 0.5248,
+  "y": 0.4596,
+  "r": 0.1528
+ }
+}

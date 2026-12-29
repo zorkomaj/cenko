@@ -1,0 +1,15 @@
+{
+ "title": "Stanovanje, 52 m²",
+ "sub": "Ljubljana, Zgornja Šiška · zgrajeno 1963 · prodano 2025",
+ "answer": 235000,
+ "decimals": 0,
+ "label": "Prodano za",
+ "img": "img/home/265.jpg",
+ "credit": "Geodetska uprava Republike Slovenije, Evidenca trga nepremičnin in ortofoto, stanje 26. 12. 2026",
+ "creditUrl": null,
+ "circle": {
+  "x": 0.4488,
+  "y": 0.5661,
+  "r": 0.1528
+ }
+}

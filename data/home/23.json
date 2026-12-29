@@ -1,0 +1,15 @@
+{
+ "title": "Stanovanje, 44 m²",
+ "sub": "Ljubljana, Vič · zgrajeno 1963 · prodano 2025",
+ "answer": 200000,
+ "decimals": 0,
+ "label": "Prodano za",
+ "img": "img/home/23.jpg",
+ "credit": "Geodetska uprava Republike Slovenije, Evidenca trga nepremičnin in ortofoto, stanje 26. 12. 2026",
+ "creditUrl": null,
+ "circle": {
+  "x": 0.5516,
+  "y": 0.4402,
+  "r": 0.1528
+ }
+}

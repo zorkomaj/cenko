@@ -1,0 +1,15 @@
+{
+ "title": "Stanovanje, 35 m²",
+ "sub": "Kranj, Klanec · zgrajeno 1982 · prodano 2025",
+ "answer": 123600,
+ "decimals": 0,
+ "label": "Prodano za",
+ "img": "img/home/328.jpg",
+ "credit": "Geodetska uprava Republike Slovenije, Evidenca trga nepremičnin in ortofoto, stanje 26. 12. 2026",
+ "creditUrl": null,
+ "circle": {
+  "x": 0.4643,
+  "y": 0.5849,
+  "r": 0.1528
+ }
+}

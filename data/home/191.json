@@ -1,0 +1,15 @@
+{
+ "title": "Stanovanje, 30 m²",
+ "sub": "Ljubljana, Moste · zgrajeno 1980 · prodano 2025",
+ "answer": 140000,
+ "decimals": 0,
+ "label": "Prodano za",
+ "img": "img/home/191.jpg",
+ "credit": "Geodetska uprava Republike Slovenije, Evidenca trga nepremičnin in ortofoto, stanje 26. 12. 2026",
+ "creditUrl": null,
+ "circle": {
+  "x": 0.4214,
+  "y": 0.4019,
+  "r": 0.1528
+ }
+}

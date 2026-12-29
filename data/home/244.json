@@ -1,0 +1,15 @@
+{
+ "title": "Hiša, 64 m²",
+ "sub": "Ajdovščina · zgrajeno 1800 · parcela 44 m² · prodano 2025",
+ "answer": 120000,
+ "decimals": 0,
+ "label": "Prodano za",
+ "img": "img/home/244.jpg",
+ "credit": "Geodetska uprava Republike Slovenije, Evidenca trga nepremičnin in ortofoto, stanje 26. 12. 2026",
+ "creditUrl": null,
+ "circle": {
+  "x": 0.4843,
+  "y": 0.5609,
+  "r": 0.1528
+ }
+}

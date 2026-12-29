@@ -1,0 +1,15 @@
+{
+ "title": "Hiša, 110 m²",
+ "sub": "Rače · zgrajeno 1976 · parcela 414 m² · prodano 2026",
+ "answer": 140000,
+ "decimals": 0,
+ "label": "Prodano za",
+ "img": "img/home/176.jpg",
+ "credit": "Geodetska uprava Republike Slovenije, Evidenca trga nepremičnin in ortofoto, stanje 26. 12. 2026",
+ "creditUrl": null,
+ "circle": {
+  "x": 0.4235,
+  "y": 0.5307,
+  "r": 0.1528
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "title": "Stanovanje, 51 m²",
+ "sub": "Senovo, Krško · zgrajeno 1959 · prodano 2025",
+ "answer": 100000,
+ "decimals": 0,
+ "label": "Prodano za",
+ "img": "img/home/180.jpg",
+ "credit": "Geodetska uprava Republike Slovenije, Evidenca trga nepremičnin in ortofoto, stanje 26. 12. 2026",
+ "creditUrl": null,
+ "circle": {
+  "x": 0.4812,
+  "y": 0.583,
+  "r": 0.1528
+ }
+}

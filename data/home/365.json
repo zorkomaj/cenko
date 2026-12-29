@@ -1,0 +1,15 @@
+{
+ "title": "Hiša, 69 m²",
+ "sub": "Nova Gorica · zgrajeno 1986 · parcela 191 m² · prodano 2025",
+ "answer": 250000,
+ "decimals": 0,
+ "label": "Prodano za",
+ "img": "img/home/365.jpg",
+ "credit": "Geodetska uprava Republike Slovenije, Evidenca trga nepremičnin in ortofoto, stanje 26. 12. 2026",
+ "creditUrl": null,
+ "circle": {
+  "x": 0.4766,
+  "y": 0.5423,
+  "r": 0.1528
+ }
+}

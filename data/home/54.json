@@ -1,0 +1,15 @@
+{
+ "title": "Stanovanje, 54 m²",
+ "sub": "Ljubljana, Vič · zgrajeno 1984 · prodano 2025",
+ "answer": 190000,
+ "decimals": 0,
+ "label": "Prodano za",
+ "img": "img/home/54.jpg",
+ "credit": "Geodetska uprava Republike Slovenije, Evidenca trga nepremičnin in ortofoto, stanje 26. 12. 2026",
+ "creditUrl": null,
+ "circle": {
+  "x": 0.5492,
+  "y": 0.6098,
+  "r": 0.1528
+ }
+}

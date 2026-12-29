@@ -1,0 +1,15 @@
+{
+ "title": "Stanovanje, 36 m²",
+ "sub": "Trbovlje · zgrajeno 1899 · prodano 2025",
+ "answer": 33000,
+ "decimals": 0,
+ "label": "Prodano za",
+ "img": "img/home/343.jpg",
+ "credit": "Geodetska uprava Republike Slovenije, Evidenca trga nepremičnin in ortofoto, stanje 26. 12. 2026",
+ "creditUrl": null,
+ "circle": {
+  "x": 0.4811,
+  "y": 0.5026,
+  "r": 0.1528
+ }
+}

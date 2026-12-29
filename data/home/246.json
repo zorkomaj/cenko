@@ -1,0 +1,15 @@
+{
+ "title": "Hiša, 80 m²",
+ "sub": "Ljutomer · zgrajeno 1978 · parcela 175 m² · prodano 2025",
+ "answer": 110000,
+ "decimals": 0,
+ "label": "Prodano za",
+ "img": "img/home/246.jpg",
+ "credit": "Geodetska uprava Republike Slovenije, Evidenca trga nepremičnin in ortofoto, stanje 26. 12. 2026",
+ "creditUrl": null,
+ "circle": {
+  "x": 0.4343,
+  "y": 0.4583,
+  "r": 0.1528
+ }
+}

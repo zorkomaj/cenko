@@ -1,0 +1,15 @@
+{
+ "title": "Stanovanje, 41 m²",
+ "sub": "Gornja Radgona · zgrajeno 1966 · prodano 2025",
+ "answer": 100000,
+ "decimals": 0,
+ "label": "Prodano za",
+ "img": "img/home/235.jpg",
+ "credit": "Geodetska uprava Republike Slovenije, Evidenca trga nepremičnin in ortofoto, stanje 26. 12. 2026",
+ "creditUrl": null,
+ "circle": {
+  "x": 0.5082,
+  "y": 0.6229,
+  "r": 0.1528
+ }
+}

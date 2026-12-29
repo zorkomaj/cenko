@@ -1,0 +1,15 @@
+{
+ "title": "Stanovanje, 23 m²",
+ "sub": "Kranj · zgrajeno 1971 · prodano 2025",
+ "answer": 111000,
+ "decimals": 0,
+ "label": "Prodano za",
+ "img": "img/home/354.jpg",
+ "credit": "Geodetska uprava Republike Slovenije, Evidenca trga nepremičnin in ortofoto, stanje 26. 12. 2026",
+ "creditUrl": null,
+ "circle": {
+  "x": 0.5962,
+  "y": 0.6158,
+  "r": 0.1528
+ }
+}

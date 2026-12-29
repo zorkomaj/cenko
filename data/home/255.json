@@ -1,0 +1,15 @@
+{
+ "title": "Stanovanje, 50 m²",
+ "sub": "Kranj · zgrajeno 1964 · prodano 2025",
+ "answer": 169000,
+ "decimals": 0,
+ "label": "Prodano za",
+ "img": "img/home/255.jpg",
+ "credit": "Geodetska uprava Republike Slovenije, Evidenca trga nepremičnin in ortofoto, stanje 26. 12. 2026",
+ "creditUrl": null,
+ "circle": {
+  "x": 0.4703,
+  "y": 0.4152,
+  "r": 0.1528
+ }
+}

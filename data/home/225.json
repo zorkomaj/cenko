@@ -1,0 +1,15 @@
+{
+ "title": "Stanovanje, 50 m²",
+ "sub": "Ljubljana, Spodnja Šiška · zgrajeno 1889 · prodano 2025",
+ "answer": 195000,
+ "decimals": 0,
+ "label": "Prodano za",
+ "img": "img/home/225.jpg",
+ "credit": "Geodetska uprava Republike Slovenije, Evidenca trga nepremičnin in ortofoto, stanje 26. 12. 2026",
+ "creditUrl": null,
+ "circle": {
+  "x": 0.4966,
+  "y": 0.5459,
+  "r": 0.1528
+ }
+}

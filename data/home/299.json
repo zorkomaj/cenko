@@ -1,0 +1,15 @@
+{
+ "title": "Stanovanje, 24 m²",
+ "sub": "Velenje · zgrajeno 1975 · prodano 2025",
+ "answer": 85000,
+ "decimals": 0,
+ "label": "Prodano za",
+ "img": "img/home/299.jpg",
+ "credit": "Geodetska uprava Republike Slovenije, Evidenca trga nepremičnin in ortofoto, stanje 26. 12. 2026",
+ "creditUrl": null,
+ "circle": {
+  "x": 0.5596,
+  "y": 0.3922,
+  "r": 0.1528
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "title": "Hiša, 80 m²",
+ "sub": "Žalec · zgrajeno 1968 · parcela 389 m² · prodano 2026",
+ "answer": 150000,
+ "decimals": 0,
+ "label": "Prodano za",
+ "img": "img/home/137.jpg",
+ "credit": "Geodetska uprava Republike Slovenije, Evidenca trga nepremičnin in ortofoto, stanje 26. 12. 2026",
+ "creditUrl": null,
+ "circle": {
+  "x": 0.4397,
+  "y": 0.5442,
+  "r": 0.1528
+ }
+}

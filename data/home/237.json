@@ -1,0 +1,15 @@
+{
+ "title": "Stanovanje, 26 m²",
+ "sub": "Celje · zgrajeno 1964 · prodano 2025",
+ "answer": 60000,
+ "decimals": 0,
+ "label": "Prodano za",
+ "img": "img/home/237.jpg",
+ "credit": "Geodetska uprava Republike Slovenije, Evidenca trga nepremičnin in ortofoto, stanje 26. 12. 2026",
+ "creditUrl": null,
+ "circle": {
+  "x": 0.4786,
+  "y": 0.4421,
+  "r": 0.1528
+ }
+}

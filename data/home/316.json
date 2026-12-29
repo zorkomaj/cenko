@@ -1,0 +1,15 @@
+{
+ "title": "Stanovanje, 40 m²",
+ "sub": "Slovenj Gradec · zgrajeno 1977 · prodano 2024",
+ "answer": 78000,
+ "decimals": 0,
+ "label": "Prodano za",
+ "img": "img/home/316.jpg",
+ "credit": "Geodetska uprava Republike Slovenije, Evidenca trga nepremičnin in ortofoto, stanje 26. 12. 2026",
+ "creditUrl": null,
+ "circle": {
+  "x": 0.4923,
+  "y": 0.4287,
+  "r": 0.1528
+ }
+}

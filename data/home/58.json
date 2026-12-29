@@ -1,0 +1,15 @@
+{
+ "title": "Stanovanje, 53 m²",
+ "sub": "Trbovlje · zgrajeno 1956 · prodano 2025",
+ "answer": 90000,
+ "decimals": 0,
+ "label": "Prodano za",
+ "img": "img/home/58.jpg",
+ "credit": "Geodetska uprava Republike Slovenije, Evidenca trga nepremičnin in ortofoto, stanje 26. 12. 2026",
+ "creditUrl": null,
+ "circle": {
+  "x": 0.5355,
+  "y": 0.5431,
+  "r": 0.1528
+ }
+}

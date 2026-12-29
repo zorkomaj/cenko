@@ -1,0 +1,15 @@
+{
+ "title": "Stanovanje, 58 m²",
+ "sub": "Lendava · zgrajeno 1988 · prodano 2025",
+ "answer": 75000,
+ "decimals": 0,
+ "label": "Prodano za",
+ "img": "img/home/203.jpg",
+ "credit": "Geodetska uprava Republike Slovenije, Evidenca trga nepremičnin in ortofoto, stanje 26. 12. 2026",
+ "creditUrl": null,
+ "circle": {
+  "x": 0.4776,
+  "y": 0.6153,
+  "r": 0.1528
+ }
+}

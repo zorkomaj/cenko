@@ -1,0 +1,15 @@
+{
+ "title": "Stanovanje, 59 m²",
+ "sub": "Brežice, Trnje · zgrajeno 1982 · prodano 2025",
+ "answer": 100000,
+ "decimals": 0,
+ "label": "Prodano za",
+ "img": "img/home/378.jpg",
+ "credit": "Geodetska uprava Republike Slovenije, Evidenca trga nepremičnin in ortofoto, stanje 26. 12. 2026",
+ "creditUrl": null,
+ "circle": {
+  "x": 0.4945,
+  "y": 0.4495,
+  "r": 0.1528
+ }
+}

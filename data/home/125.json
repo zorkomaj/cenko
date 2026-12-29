@@ -1,0 +1,15 @@
+{
+ "title": "Stanovanje, 23 m²",
+ "sub": "Ljubljana · zgrajeno 1600 · prodano 2025",
+ "answer": 172000,
+ "decimals": 0,
+ "label": "Prodano za",
+ "img": "img/home/125.jpg",
+ "credit": "Geodetska uprava Republike Slovenije, Evidenca trga nepremičnin in ortofoto, stanje 26. 12. 2026",
+ "creditUrl": null,
+ "circle": {
+  "x": 0.5318,
+  "y": 0.4833,
+  "r": 0.1528
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "title": "Stanovanje, 76 m²",
+ "sub": "Ljubljana, Štepanja vas · zgrajeno 1975 · prodano 2025",
+ "answer": 283000,
+ "decimals": 0,
+ "label": "Prodano za",
+ "img": "img/home/31.jpg",
+ "credit": "Geodetska uprava Republike Slovenije, Evidenca trga nepremičnin in ortofoto, stanje 26. 12. 2026",
+ "creditUrl": null,
+ "circle": {
+  "x": 0.38,
+  "y": 0.4299,
+  "r": 0.1528
+ }
+}

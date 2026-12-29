@@ -1,0 +1,15 @@
+{
+ "title": "Stanovanje, 83 m²",
+ "sub": "Ljubljana, Tabor · zgrajeno 2001 · prodano 2025",
+ "answer": 415000,
+ "decimals": 0,
+ "label": "Prodano za",
+ "img": "img/home/400.jpg",
+ "credit": "Geodetska uprava Republike Slovenije, Evidenca trga nepremičnin in ortofoto, stanje 26. 12. 2026",
+ "creditUrl": null,
+ "circle": {
+  "x": 0.4318,
+  "y": 0.381,
+  "r": 0.1528
+ }
+}

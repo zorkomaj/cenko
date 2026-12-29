@@ -1,0 +1,15 @@
+{
+ "title": "Hiša, 118 m²",
+ "sub": "Radeče · zgrajeno 1900 · parcela 711 m² · prodano 2025",
+ "answer": 145000,
+ "decimals": 0,
+ "label": "Prodano za",
+ "img": "img/home/131.jpg",
+ "credit": "Geodetska uprava Republike Slovenije, Evidenca trga nepremičnin in ortofoto, stanje 26. 12. 2026",
+ "creditUrl": null,
+ "circle": {
+  "x": 0.4354,
+  "y": 0.5271,
+  "r": 0.1528
+ }
+}

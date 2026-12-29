@@ -1,0 +1,15 @@
+{
+ "title": "Stanovanje, 41 m²",
+ "sub": "Izola · zgrajeno 1978 · prodano 2025",
+ "answer": 140000,
+ "decimals": 0,
+ "label": "Prodano za",
+ "img": "img/home/273.jpg",
+ "credit": "Geodetska uprava Republike Slovenije, Evidenca trga nepremičnin in ortofoto, stanje 26. 12. 2026",
+ "creditUrl": null,
+ "circle": {
+  "x": 0.4881,
+  "y": 0.5381,
+  "r": 0.1528
+ }
+}
