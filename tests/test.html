@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tests</title>
+<link rel="icon" href="data:,">
+</head>
+<body>
+<pre id="out"></pre>
+<script type="module">
+// Add new test files to this list.
+const MODULES = [
+  './core.test.js',
+  './store.test.js',
+];
+const TIMEOUT_MS = 2000;
+
+const cases = [];
+const failures = [];
+
+function same(a, b) {
+  if (Object.is(a, b)) return true;
+  if (typeof a !== 'object' || typeof b !== 'object' || a === null || b === null) return false;
+  if (Array.isArray(a) !== Array.isArray(b)) return false;
+  const keys = Object.keys(a);
+  return keys.length === Object.keys(b).length &&
+    keys.every((k) => Object.hasOwn(b, k) && same(a[k], b[k]));
+}
+
+window.test = (name, fn) => cases.push({name, fn});
+window.eq = (actual, expected) => {
+  if (!same(actual, expected)) {
+    throw new Error(`expected ${JSON.stringify(expected)}, got ${JSON.stringify(actual)}`);
+  }
+};
+
+function withTimeout(promise) {
+  let timer;
+  const late = new Promise((_, reject) => {
+    timer = setTimeout(() => reject(new Error('timed out')), TIMEOUT_MS);
+  });
+  return Promise.race([promise, late]).finally(() => clearTimeout(timer));
+}
+
+// Written as it happens, so the names survive a run that never finishes.
+function fail(message) {
+  failures.push(message);
+  document.getElementById('out').append(`FAIL ${message}\n`);
+  // An error can arrive after the result is written; it still fails the run.
+  if (document.body.dataset.result) document.body.dataset.result = 'fail';
+}
+
+// Throws in timers, event handlers and promises nobody awaits reach no test.
+window.addEventListener('error', (event) => fail(`uncaught error: ${event.message}`));
+window.addEventListener('unhandledrejection', (event) => {
+  fail(`unhandled rejection: ${event.reason?.message ?? event.reason}`);
+});
+
+for (const path of MODULES) {
+  const before = cases.length;
+  try {
+    await import(path);
+    if (cases.length === before) fail(`${path}: no tests were registered`);
+  } catch (error) {
+    fail(`${path}: ${error.message}`);
+  }
+}
+
+// One at a time, so tests that share storage do not overlap.
+for (const {name, fn} of cases) {
+  try {
+    await withTimeout(fn());
+  } catch (error) {
+    fail(`${name}: ${error.message}`);
+  }
+}
+
+// Lets errors still queued from the last test arrive. A zero delay is too short for rejections.
+await new Promise((resolve) => setTimeout(resolve, 100));
+
+if (!cases.length) fail('no tests were registered');
+
+document.getElementById('out').append(`${cases.length} tests, ${failures.length} failures`);
+document.body.dataset.result = failures.length ? 'fail' : 'pass';
+</script>
+</body>
+</html>
