@@ -2,10 +2,12 @@
 
     py tools/build_food.py [--today YYYY-MM-DD] [--root PATH] [--no-images]
 
-Each product's photo is downloaded once. Days up to today's are never changed.
+Each product's photo is downloaded once. A row with photo_url and photo_page
+both empty uses your own picture, img/food/<id>.jpg. Days up to today's are never changed.
 """
 
 import http.client
+import math
 import re
 import sys
 import time
@@ -20,6 +22,7 @@ USER_AGENT = "cenko-build/1.0"
 PAUSE = 1
 TRIES = 3
 TIMEOUT = 30
+OWN_LIMIT = 300_000
 COLUMNS = ("id", "name", "quantity", "note", "price", "price_date",
            "photo_url", "photo_page")
 CREDIT = "Foto: Open Food Facts, CC BY-SA 3.0"
@@ -60,6 +63,11 @@ def month_sl(text):
     return f"{MONTHS[day.month - 1]} {day.year}"
 
 
+def is_own_picture(row):
+    """Both cells empty: the picture is our own, and nobody is credited."""
+    return not row.get("photo_url") and not row.get("photo_page")
+
+
 def food_puzzle(row):
     price = parse_price(row.get("price", ""))
     try:
@@ -71,13 +79,14 @@ def food_puzzle(row):
     sub = f"redna cena, {month}"
     if row.get("note"):
         sub = f"{row['note']} · {sub}"
+    own = is_own_picture(row)
     return {
         "title": ", ".join(filter(None, (row.get("name"), row.get("quantity")))),
         "sub": sub,
         "answer": price, "decimals": 2, "label": "Cena v trgovini",
         "img": f"img/food/{row['id']}.jpg",
-        "credit": CREDIT,
-        "creditUrl": row.get("photo_page") or None,
+        "credit": "" if own else CREDIT,
+        "creditUrl": None if own else row.get("photo_page") or None,
     }
 
 
@@ -103,6 +112,19 @@ def download(url, path):
     return reason
 
 
+def own_picture_problem(path):
+    """Why the hand-made picture cannot be used, or None."""
+    if not path.is_file():
+        return "ni slike (no picture)"
+    if not daily.is_jpeg(path):
+        return "picture is not a JPEG"
+    size = path.stat().st_size
+    if size > OWN_LIMIT:
+        return (f"picture is {math.ceil(size / 1000)} kB, "
+                f"the limit is {OWN_LIMIT // 1000} kB")
+    return None
+
+
 def main(argv=None):
     args = daily.arguments(__doc__.splitlines()[0], argv, images_option=True)
 
@@ -114,12 +136,20 @@ def main(argv=None):
                           else "no usable price_date")
         if not row.get("name"):
             return None, "no name"
+        path = args.root / puzzle["img"]
+        if is_own_picture(row):
+            reason = own_picture_problem(path)
+            return (None, reason) if reason else (puzzle, None)
+        # A half-edited row could publish a downloaded photo with no credit.
+        if not row.get("photo_url"):
+            return None, ("photo_url is empty but photo_page is not; for your "
+                          "own picture, clear photo_page as well and put your "
+                          f"file at {puzzle['img']}")
         # The licence asks for a link with the credit.
         if not puzzle["creditUrl"]:
-            return None, "no photo_page"
-        path = args.root / puzzle["img"]
+            return None, "no photo_page (the credit needs its link)"
         if not args.no_images and not daily.is_jpeg(path):
-            reason = download(row.get("photo_url", ""), path)
+            reason = download(row["photo_url"], path)
             if reason:
                 return None, reason
         return puzzle, None

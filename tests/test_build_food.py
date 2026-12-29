@@ -87,6 +87,12 @@ class Puzzle(unittest.TestCase):
         self.assertEqual(bf.food_puzzle(ROW | {"note": "mleta kava"})["sub"],
                          "mleta kava · redna cena, december 2026")
 
+    def test_own_picture_has_no_credit(self):
+        got = bf.food_puzzle(ROW | {"photo_url": "", "photo_page": ""})
+        self.assertEqual((got["credit"], got["creditUrl"]), ("", None))
+        got = bf.food_puzzle(ROW | {"photo_url": ""})
+        self.assertEqual(got["credit"], bf.CREDIT)
+
     def test_missing_or_bad(self):
         for changes in ({"price": ""}, {"price": "x"}, {"price_date": ""},
                         {"price_date": "31. 2. 2027"}):
@@ -186,6 +192,57 @@ class Main(unittest.TestCase):
             self.run_main(rows(21))
         for name in ("item-0.jpg", "item-1.jpg"):
             self.assertEqual((folder / name).read_bytes(), JPEG)
+
+    def test_own_pictures(self):
+        folder = self.root / "img" / "food"
+        folder.mkdir(parents=True)
+        own = {"photo_url": "", "photo_page": ""}
+        items = rows(20) + [ROW | own | {"id": name} for name in
+                            ("mine", "limit", "gone", "big", "text")]
+        for i in range(20):
+            (folder / f"item-{i}.jpg").write_bytes(JPEG)
+        (folder / "mine.jpg").write_bytes(JPEG)
+        (folder / "limit.jpg").write_bytes(JPEG.ljust(300_000, b"x"))
+        (folder / "big.jpg").write_bytes(JPEG.ljust(400_000, b"x"))
+        (folder / "text.jpg").write_bytes(b"<html>")
+        with mock.patch("urllib.request.urlopen") as urlopen:
+            out = self.run_main(items)
+        urlopen.assert_not_called()
+        self.assertEqual(self.used(), {f"item-{i}" for i in range(20)}
+                         | {"mine", "limit"})
+        for text in ("22 rows used, 3 skipped", "gone: ni slike (no picture)",
+                     "big: picture is 400 kB, the limit is 300 kB",
+                     "text: picture is not a JPEG"):
+            self.assertIn(text, out)
+        puzzles = {d["id"]: d for d in (
+            json.loads(p.read_text("utf-8"))
+            for p in (self.root / "data" / "food").glob("*.json"))}
+        self.assertEqual(
+            (puzzles["mine"]["credit"], puzzles["mine"]["creditUrl"]),
+            ("", None))
+        self.assertEqual(
+            (puzzles["item-0"]["credit"], puzzles["item-0"]["creditUrl"]),
+            (bf.CREDIT, ROW["photo_page"]))
+
+    def test_half_edited_rows_are_skipped(self):
+        folder = self.root / "img" / "food"
+        folder.mkdir(parents=True)
+        items = rows(20) + [ROW | {"id": "no-url", "photo_url": ""},
+                            ROW | {"id": "no-page", "photo_page": ""}]
+        for row in items:
+            (folder / f"{row['id']}.jpg").write_bytes(JPEG)
+        for extra in ((), ("--no-images",)):
+            with mock.patch("urllib.request.urlopen") as urlopen:
+                out = self.run_main(items, *extra)
+            urlopen.assert_not_called()
+            self.assertEqual(self.used(), {f"item-{i}" for i in range(20)})
+            self.assertIn("20 rows used, 2 skipped", out)
+            self.assertIn(
+                "no-url: photo_url is empty but photo_page is not; for your own "
+                "picture, clear photo_page as well and put your file at "
+                "img/food/no-url.jpg", out)
+            self.assertIn("no-page: no photo_page (the credit needs its link)",
+                          out)
 
     def test_download_once_and_failures_are_skipped(self):
         calls = []
