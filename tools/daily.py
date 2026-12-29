@@ -135,7 +135,7 @@ def arguments(description, argv, images_option=False):
     parser.add_argument("--root", type=Path, default=ROOT)
     if images_option:
         parser.add_argument("--no-images", action="store_true",
-                            help="do not download or require pictures")
+                            help="do not download pictures")
     args = parser.parse_args(argv)
     args.today = args.today or ljubljana_time().date()
     return args
