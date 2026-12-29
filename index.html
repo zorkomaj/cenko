@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cenko</title>
+<meta name="description" content="Ugani ceno v šestih poskusih.">
+<meta property="og:title" content="Cenko">
+<meta property="og:description" content="Ugani ceno v šestih poskusih.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<div class="app" id="app">
+  <header class="top">
+    <button class="ico" data-open="help" aria-label="Kako se igra"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.7 2.2c-.8.5-1.2 1-1.2 2M12 16.8v.2"/></svg></button>
+    <h1>Cenko</h1>
+    <div class="r">
+      <button class="ico" data-open="archive" aria-label="Arhiv"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="1"/><path d="M4 10h16M9 3v4M15 3v4"/></svg></button>
+      <button class="ico" data-open="stats" aria-label="Statistika"><svg viewBox="0 0 24 24"><path d="M6 20v-8M12 20V4M18 20v-5"/></svg></button>
+    </div>
+  </header>
+  <nav class="tabs" id="tabs">
+    <button class="tab" data-tab="home">Nepremičnine<i></i></button>
+    <button class="tab" data-tab="food">Živila<i></i></button>
+    <button class="tab" data-tab="car">Avti<i></i></button>
+  </nav>
+  <p class="past" id="past" hidden>Arhiv · <span id="past-date"></span> <button data-today>Danes</button></p>
+  <p class="note" id="note" hidden></p>
+  <main class="main" id="main">
+    <div class="media" id="media"></div>
+    <p class="cap" id="credit"></p>
+    <p class="clue"><b id="title"></b><span id="sub"></span></p>
+    <div class="grid" id="grid" aria-live="polite"></div>
+  </main>
+  <div class="pad" id="pad">
+    <button class="key" data-key="1">1</button>
+    <button class="key" data-key="2">2</button>
+    <button class="key" data-key="3">3</button>
+    <button class="key" data-key="4">4</button>
+    <button class="key" data-key="5">5</button>
+    <button class="key" data-key="6">6</button>
+    <button class="key" data-key="7">7</button>
+    <button class="key" data-key="8">8</button>
+    <button class="key" data-key="9">9</button>
+    <button class="key go" data-key="go">Ugibaj</button>
+    <button class="key" data-key="0">0</button>
+    <button class="key" data-key="del" aria-label="Briši"><svg viewBox="0 0 24 24"><path d="M9 6h11v12H9l-5-6zM12 9.5l5 5M17 9.5l-5 5"/></svg></button>
+  </div>
+  <div class="end" id="end" hidden>
+    <small id="label"></small>
+    <div class="price" id="price"></div>
+    <button class="btn" id="deli" data-share="one">Deli</button>
+    <div class="links">
+      <button data-share="all">Deli vse tri</button>
+      <button id="next"></button>
+      <span id="wait">Nove uganke čez <b id="count"></b></span>
+    </div>
+  </div>
+</div>
+<div class="scrim" id="scrim" hidden><div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title" tabindex="-1"></div></div>
+<div class="toast" id="toast" role="status"></div>
+
+<template id="help">
+  <p>Ugani ceno v šestih poskusih.</p>
+  <p>Barva pove, kako blizu si. Puščica pove, ali je prava cena višja ali nižja.</p>
+  <div class="row far"><div class="cell">90.000 €</div><div class="cell">↑</div></div>
+  <p class="ex">Več kot 25 % stran. Prava cena je višja.</p>
+  <div class="row near"><div class="cell">150.000 €</div><div class="cell">↓</div></div>
+  <p class="ex">Do 25 % stran. Prava cena je nižja.</p>
+  <div class="row hit"><div class="cell">126.000 €</div><div class="cell">✓</div></div>
+  <p class="ex">Do 5 % stran. Zadetek.</p>
+  <p>Vsak dan ob polnoči so nove tri uganke.</p>
+</template>
+</body>
+</html>
